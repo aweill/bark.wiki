@@ -36,3 +36,18 @@ Downloading: "https://dl.fbaipublicfiles.com/encodec/v0/encodec_24khz-d7cc33bc.t
 100%|██████████| 100/100 [01:34<00:00, 1.05it/s]
 
 100%|██████████| 36/36 [08:11<00:00, 13.66s/it]
+
+
+***
+
+**第一次训练输出的内容**  
+
+runfile('D:/software/17_git_bash/bark/20230605_test.py', wdir='D:/software/17_git_bash/bark')
+
+Reloaded modules: bark.model, bark.model_fine, bark.generation, bark.api, bark
+
+No GPU being used. Careful, inference might be very slow!
+
+100%|██████████| 100/100 [01:03<00:00,  1.58it/s]
+
+100%|██████████| 25/25 [05:30<00:00, 13.22s/it]
