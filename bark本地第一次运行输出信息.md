@@ -1,3 +1,6 @@
+下载了将近24G的文件到
+
+
 runfile('D:/software/17_git_bash/bark/20230605_test.py', wdir='D:/software/17_git_bash/bark')
 
 C:\Users\sun78\anaconda3\lib\site-packages\torchaudio\backend\utils.py:74: UserWarning: No audio backend is available.
