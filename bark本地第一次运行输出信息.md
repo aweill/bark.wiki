@@ -1,4 +1,4 @@
-下载了将近24G的文件到
+下载了将近24G的文件到 C:\Users\sun78\.cache\huggingface
 
 
 runfile('D:/software/17_git_bash/bark/20230605_test.py', wdir='D:/software/17_git_bash/bark')
